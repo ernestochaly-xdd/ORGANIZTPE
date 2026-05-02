@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+body{
+    background-color: #181818;
+}
+header{
+    padding: 1px;
+    border-radius: 60px 60px 60px 60px;
+}
+
